@@ -1,0 +1,46 @@
+# Virtual environment
+venv/
+env/
+ENV/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data folders (optional - remove if you want to include sample data)
+data/input_videos/*
+data/output_shorts/*
+data/temp/*
+!data/input_videos/.gitkeep
+!data/output_shorts/.gitkeep
+!data/temp/.gitkeep
+
+# Large files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+
+# Whisper models (large)
+*.pt
+*.bin
+
+# Logs
+*.log
+logs/

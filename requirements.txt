@@ -1,0 +1,10 @@
+moviepy==2.0.0.dev2
+librosa==0.10.1
+mediapipe==0.10.11
+openai-whisper==20231117
+streamlit==1.29.0
+Flask==3.0.2
+numpy==1.24.3
+pydub==0.25.1
+opencv-python==4.8.1.78
+pillow==10.1.0
